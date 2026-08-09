@@ -1,0 +1,10 @@
+# Path of Exile 2 filter sample
+Show
+	BaseType "Exalted Orb"
+	SetTextColor 255 255 255
+	SetCornerText 100
+	SetWaypointBeam
+	SetFontSize 40
+Hide
+	Class "Currency"
+	SetTownText 200

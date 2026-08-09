@@ -1,0 +1,8 @@
+# 中文注释：国服过滤器（GBK 编码示例）
+Show
+	BaseType "Mirror of Kalandra"
+	SetTextColor 255 215 0
+	SetFontSize 45
+Hide
+	Class "Map"
+	SetBackgroundColor 0 0 0 100
